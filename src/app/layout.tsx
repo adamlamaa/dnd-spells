@@ -39,7 +39,7 @@ export default function RootLayout({
           <footer>
             <GlossyBox className="flex items-center justify-center gap-4 p-4">
               <LinkButtonWithTooltip
-                href={"https://coff.ee/akvila"}
+                href={"https://buymeacoffee.com/akvila"}
                 tooltipContent={"Buy me a coffee"}
                 icon={
                   <Image

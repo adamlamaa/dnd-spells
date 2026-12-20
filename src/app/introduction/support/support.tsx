@@ -20,7 +20,7 @@ export const Support = () => {
           coffee! Your support helps me keep improving the website.
         </p>
         <Link
-          href={"https://coff.ee/akvila"}
+          href={"https://buymeacoffee.com/akvila"}
           target={"_blank"}
           className={"w-full"}
         >
